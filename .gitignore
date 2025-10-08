@@ -9,3 +9,4 @@ lib/
 
 # Virtual environments
 .venv
+meta.json
