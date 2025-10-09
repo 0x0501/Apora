@@ -7,10 +7,13 @@
     "translation_target_field_name": "",
     "dict": {
         "inquire_field": "",
+        "full_text_field": "",
         "part_of_speech_field": "",
         "meaning_field": "",
         "chinese_meaning_field": "",
         "dict_ipa_field": "",
+        "colorize_inquired_field": true,
+        "colorize_color": "#4096ff",
         "substitute_inquired_word_with_original_form": false
     }
 }
