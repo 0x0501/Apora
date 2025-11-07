@@ -1,5 +1,7 @@
 # `Apora`
 
+**⚠️ This plugin is currently under development, so some feature or configuration may change in the future.**
+
 Accelerate your learning process with Anki⭐.
 
 > Apora provide tools out of box that can boost your learning experience, such
